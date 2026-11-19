@@ -28,7 +28,7 @@ Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI
 <td width="50%"><a href="https://www.supersoldierbattle.com"><img src="https://www.supersoldierbattle.com/images/ssb-og-image.jpg" width="100%" alt="Super Soldier Battle multiplayer Three.js browser shooter game key art" /></a></td>
 <td width="50%">
 <b><a href="https://www.supersoldierbattle.com">Super Soldier Battle</a></b>: a free multiplayer 3D shooter built with Three.js. You play it in the browser with no download.<br/><br/>
-<b>Latest game updates (dev logs):</b>
+<b>Game dev logs:</b>
 <ul>
 <li><a href="https://www.shanebrumback.com/articles/dev-log-2026-10-23-health-ammo-shield-pickups.html">Health, ammo & shield pickups spread across the island</a> (Oct 23, 2026)</li>
 <li><a href="https://www.shanebrumback.com/articles/dev-log-2026-10-22-burning-ruins-and-wrecks.html">Burning ruins & gunship wrecks</a> (Oct 22, 2026)</li>
@@ -45,6 +45,23 @@ Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI
 <td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/dev-log-2026-10-21-bunkers-and-beaches.html"><img src="https://www.shanebrumback.com/images/dev-log-2026-10-21-bunkers-and-beaches.jpg" width="100%" alt="Super Soldier Battle dev log: walk-in bunkers with sniper slots and new beaches" /></a><br/><sub>Bunkers & beaches update</sub></td>
 </tr>
 </table>
+
+## 🆕 New Games This Month (Indie Forge Studio)
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://arenablasters.com/"><img src="https://www.shanebrumback.com/images/arena-blasters-og.jpg?v=20261115ab" width="100%" alt="Arena Blasters, a free online 3D arena shooter built with Three.js" /></a><br/><b>Arena Blasters</b><br/><sub>Free 3D arena shooter (Nov 16)</sub></td>
+<td width="33%" align="center"><a href="https://indieforgestudio.com/games/strike-flick/"><img src="https://www.shanebrumback.com/images/strike-flick-og.jpg?v=20261118" width="100%" alt="Strike Flick, a free Three.js 3D synthwave bowling game" /></a><br/><b>Strike Flick</b><br/><sub>Synthwave 3D bowling (Nov 18)</sub></td>
+<td width="33%" align="center"><a href="https://indieforgestudio.com/games/sky-strike-lanes/"><img src="https://www.shanebrumback.com/images/sky-strike-lanes-og.jpg?v=20261115" width="100%" alt="Sky Strike Lanes, a free Three.js 3D jet lane shooter game" /></a><br/><b>Sky Strike Lanes</b><br/><sub>Jet lane shooter (Nov 15)</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://indieforgestudio.com/games/anatomy-skeletal-system/"><img src="https://www.shanebrumback.com/images/skeletal-system-3d-anatomy-quiz-article-card-20261116.jpg?v=20261116c1" width="100%" alt="Skeletal System 3D anatomy quiz, one of nine free Three.js medical anatomy games" /></a><br/><b>3D Anatomy Quizzes</b><br/><sub>9 medical anatomy games (Nov 14)</sub></td>
+<td align="center"><a href="https://indieforgestudio.com/games/neon-turret-rush/"><img src="https://www.shanebrumback.com/images/neon-turret-rush-og.jpg?v=20261114cr" width="100%" alt="Neon Turret Rush, a free Three.js 3D turret shooter game" /></a><br/><b>Neon Turret Rush</b><br/><sub>Neon turret shooter (Nov 14)</sub></td>
+<td align="center"><a href="https://indieforgestudio.com/games/drift-dash/"><img src="https://www.shanebrumback.com/images/drift-dash-og.jpg?v=20261114cr" width="100%" alt="Drift Dash, a free Three.js 3D drift racing game" /></a><br/><b>Drift Dash</b><br/><sub>3D drift racing (Nov 11)</sub></td>
+</tr>
+</table>
+
+➡️ All Indie Forge Studio games: **[indieforgestudio.com/games.html](https://indieforgestudio.com/games.html)**
 
 ## 🕹️ More Three.js Browser Games & Demos
 
@@ -82,14 +99,14 @@ Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-spread-pickups-terrain-raycast-spacing.html"><img src="https://www.shanebrumback.com/images/threejs-spread-pickups-terrain-raycast-spacing.png" width="100%" alt="Three.js tutorial: scatter pickups across a terrain with raycast placement" /></a><br/><sub>Scatter pickups across a terrain with raycasts</sub></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-gpu-fire-particles-two-draw-calls.html"><img src="https://www.shanebrumback.com/images/threejs-gpu-fire-particles-two-draw-calls.png" width="100%" alt="Three.js tutorial: GPU flames, embers and smoke particles in two draw calls" /></a><br/><sub>Many fires, two draw calls: GPU particles</sub></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-wall-colliders-bvh-bullet-blocking.html"><img src="https://www.shanebrumback.com/images/threejs-wall-colliders-bvh-bullet-blocking.png" width="100%" alt="Three.js tutorial: box colliders and BVH raycasts so walls stop bullets" /></a><br/><sub>Walls that stop bullets: BVH raycasts</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-multiplayer-game-interpolation-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-multiplayer-game-interpolation-tutorial-card.jpg?v=20261118wk" width="100%" alt="Three.js multiplayer game tutorial: smooth remote players with interpolation" /></a><br/><sub>Multiplayer: smooth players with interpolation</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/threejs-multiplayer-game-authoritative-server-websockets.html"><img src="https://www.shanebrumback.com/images/threejs-multiplayer-game-authoritative-server-websockets-card.jpg?v=20261118wk" width="100%" alt="Three.js multiplayer game article: authoritative server with WebSockets" /></a><br/><sub>Multiplayer: authoritative server with WebSockets</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-verlet-hanging-cloth-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-verlet-hanging-cloth-tutorial-card.jpg?v=20261113cs1" width="100%" alt="Three.js cloth simulation part 1: hang a Verlet cloth sheet" /></a><br/><sub>Cloth simulation part 1: Verlet cloth</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-campfire-grok-bot.html"><img src="https://www.shanebrumback.com/images/threejs-campfire-banner.jpg" width="100%" alt="Three.js tutorial: realistic campfire with particle flames, embers and smoke" /></a><br/><sub>Realistic Three.js campfire</sub></td>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-armored-soldier-grok-bot.html"><img src="https://www.shanebrumback.com/images/threejs-armored-soldier-hero.jpg" width="100%" alt="Three.js tutorial: rigged, animated, playable armored soldier game character" /></a><br/><sub>Playable rigged game character (GLB)</sub></td>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rockfire-explosion.html"><img src="https://www.shanebrumback.com/images/threejs-rock-fire-explosion-effect.jpg" width="100%" alt="Three.js tutorial: 3D rockfire explosion with debris, sparks and shockwave" /></a><br/><sub>3D rockfire explosion effect</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-wind-flag-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-wind-flag-tutorial-card.jpg?v=20261113cs2" width="100%" alt="Three.js cloth simulation part 2: wave a flag in the wind" /></a><br/><sub>Cloth simulation part 2: flag in the wind</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-tearable-flag-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-tearable-flag-tutorial-card.jpg?v=20261113cs3" width="100%" alt="Three.js cloth simulation part 3: build a tearable wind flag" /></a><br/><sub>Cloth simulation part 3: tearable flag</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rapier-physics-rocket-lander-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-rapier-physics-rocket-lander-tutorial-card.jpg?v=20261104" width="100%" alt="Three.js Rapier physics tutorial: rocket lander with thrust and wind" /></a><br/><sub>Rapier physics: rocket lander</sub></td>
 </tr>
 </table>
 
