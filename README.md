@@ -2,11 +2,52 @@
 <h1 align="center">Shane Brumback - Indie Forge Studio</h1>
 <p align="center"><b>Three.js 3D Game & AI Developer</b></p>
 
-<p align="center">
-  <a href="https://www.supersoldierbattle.com">
-    <img src="https://www.supersoldierbattle.com/images/ssb-og-image.jpg" width="100%" alt="Super Soldier Battle, a free multiplayer Three.js 3D shooter you play in the browser, by Shane Brumback" />
-  </a>
-</p>
+<!-- GAME-TEASER-COLLAGE:START -->
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://arenablasters.com/"><img src="https://www.shanebrumback.com/images/arena-blasters/arena-blasters-promo-hero-1200x630.png" width="100%" alt="Arena Blasters, free 3D browser game" /></a><br /><a href="https://arenablasters.com/"><b>Arena Blasters</b></a></td>
+    <td align="center" width="50%"><a href="https://indieforgestudio.com/games/anatomy/"><img src="https://www.shanebrumback.com/images/game-teasers/medsim-anatomy-promo-hero-1200x630.png" width="100%" alt="IFS MedSim, free 3D browser game" /></a><br /><a href="https://indieforgestudio.com/games/anatomy/"><b>IFS MedSim</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://supersoldierbattle.com/"><img src="https://www.shanebrumback.com/images/game-teasers/super-soldier-battle-promo-hero-1200x630.png" width="100%" alt="Super Soldier Battle, free 3D browser game" /></a><br /><a href="https://supersoldierbattle.com/"><b>Super Soldier Battle</b></a></td>
+    <td align="center" width="50%"><a href="https://www.shanebrumback.com/threejs-zombie-attack.html"><img src="https://www.shanebrumback.com/images/game-teasers/zombie-attack-promo-hero-1200x630.png" width="100%" alt="Zombie Attack, free 3D browser game" /></a><br /><a href="https://www.shanebrumback.com/threejs-zombie-attack.html"><b>Zombie Attack</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://www.spacewowgame.com/"><img src="https://www.shanebrumback.com/images/game-teasers/space-wow-promo-hero-1200x630.png" width="100%" alt="Space Wow, free 3D browser game" /></a><br /><a href="https://www.spacewowgame.com/"><b>Space Wow</b></a></td>
+    <td align="center" width="50%"><a href="https://www.shanebrumback.com/planet-quest-solar-system-explorer.html"><img src="https://www.shanebrumback.com/images/game-teasers/planet-quest-promo-hero-1200x630.png" width="100%" alt="Planet Quest, free 3D browser game" /></a><br /><a href="https://www.shanebrumback.com/planet-quest-solar-system-explorer.html"><b>Planet Quest</b></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://www.shanebrumback.com/articles/fps-game-starter-threejs.html"><img src="https://www.shanebrumback.com/images/game-teasers/fps-starter-promo-hero-1200x630.png" width="100%" alt="FPS Starter, free 3D browser game" /></a><br /><a href="https://www.shanebrumback.com/articles/fps-game-starter-threejs.html"><b>FPS Starter</b></a></td>
+    <td align="center" width="50%"><a href="https://www.shanebrumback.com/tutorials/first-person-shooter-game-tommy-gun-starter-code.html"><img src="https://www.shanebrumback.com/images/game-teasers/tommy-gun-promo-hero-1200x630.png" width="100%" alt="Tommy Gun, free 3D browser game" /></a><br /><a href="https://www.shanebrumback.com/tutorials/first-person-shooter-game-tommy-gun-starter-code.html"><b>Tommy Gun</b></a></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/strike-flick/"><img src="https://www.shanebrumback.com/images/strike-flick-entry-screen-9x16.webp" width="100%" alt="Strike Flick, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/strike-flick/">Strike Flick</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/sky-strike-lanes/"><img src="https://www.shanebrumback.com/images/sky-strike-lanes-entry-screen-9x16.webp" width="100%" alt="Sky Strike Lanes, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/sky-strike-lanes/">Sky Strike Lanes</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/neon-turret-rush/"><img src="https://www.shanebrumback.com/images/neon-turret-rush-entry-screen-9x16.webp" width="100%" alt="Neon Turret Rush, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/neon-turret-rush/">Neon Turret Rush</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/drift-dash/"><img src="https://www.shanebrumback.com/images/drift-dash-entry-screen-9x16.webp" width="100%" alt="Drift Dash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/drift-dash/">Drift Dash</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/lane-gunner/"><img src="https://www.shanebrumback.com/images/lane-gunner-entry-screen-9x16.webp" width="100%" alt="Lane Gunner, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/lane-gunner/">Lane Gunner</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/wall-flip/"><img src="https://www.shanebrumback.com/images/wall-flip-entry-screen-9x16.webp" width="100%" alt="Wall Flip, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/wall-flip/">Wall Flip</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/rocket-lander/"><img src="https://www.shanebrumback.com/images/rocket-lander-entry-screen-9x16.webp" width="100%" alt="Rocket Lander, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/rocket-lander/">Rocket Lander</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/balloon-guard/"><img src="https://www.shanebrumback.com/images/balloon-guard-entry-screen-9x16.webp" width="100%" alt="Balloon Guard, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/balloon-guard/">Balloon Guard</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/tap-jump-road/"><img src="https://www.shanebrumback.com/images/tap-jump-road-entry-screen-9x16.webp" width="100%" alt="Tap Jump Road, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/tap-jump-road/">Tap Jump Road</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/helix-drop/"><img src="https://www.shanebrumback.com/images/helix-drop-entry-screen-9x16.webp" width="100%" alt="Helix Drop, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/helix-drop/">Helix Drop</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/snake-glide/"><img src="https://www.shanebrumback.com/images/snake-glide-entry-screen-9x16.webp" width="100%" alt="Snake Glide 3D, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/snake-glide/">Snake Glide 3D</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/fruit-slash/"><img src="https://www.shanebrumback.com/images/fruit-slash-entry-screen-9x16.webp" width="100%" alt="Fruit Slash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/fruit-slash/">Fruit Slash</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/sky-hopper/"><img src="https://www.shanebrumback.com/images/sky-hopper-entry-screen-9x16.webp" width="100%" alt="Sky Hopper, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/sky-hopper/">Sky Hopper</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/knife-spin/"><img src="https://www.shanebrumback.com/images/knife-spin-entry-screen-9x16.webp" width="100%" alt="Knife Spin, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/knife-spin/">Knife Spin</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/brick-blaster/"><img src="https://www.shanebrumback.com/images/brick-blaster-entry-screen-9x16.webp" width="100%" alt="Brick Blaster, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/brick-blaster/">Brick Blaster</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/stack-tower/"><img src="https://www.shanebrumback.com/images/stack-tower-entry-screen-9x16.webp" width="100%" alt="Stack Tower 3D, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/stack-tower/">Stack Tower 3D</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/orbit-dodge/"><img src="https://www.shanebrumback.com/images/orbit-dodge-entry-screen-9x16.webp" width="100%" alt="Orbit Dodge, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/orbit-dodge/">Orbit Dodge</a></td>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/color-gate-rush/"><img src="https://www.shanebrumback.com/images/color-gate-rush-entry-screen-9x16.webp" width="100%" alt="Color Gate Rush, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/color-gate-rush/">Color Gate Rush</a></td>
+  </tr>
+</table>
+<!-- GAME-TEASER-COLLAGE:END -->
 
 <p align="center">
   <b>Three.js · WebGL · Browser Games · AI-Assisted Game Development</b><br/>
