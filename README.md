@@ -55,12 +55,32 @@
   <a href="https://www.shanebrumback.com/indieforge-index.html">Indie Forge Studio</a> ·
   <a href="https://www.supersoldierbattle.com">Play Super Soldier Battle</a> ·
   <a href="https://www.shanebrumback.com/tutorials.html">Tutorials</a> ·
-  <a href="https://www.shanebrumback.com/articles.html">Articles</a>
+  <a href="https://www.shanebrumback.com/articles.html">Articles</a> ·
+  <a href="https://editor.indieforgestudio.com/">Live 3D Game Editor</a>
 </p>
 
 Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI developer**, and I run **[Indie Forge Studio](https://www.shanebrumback.com/indieforge-index.html)**. I build **multiplayer 3D browser games**, real-time particle and VFX systems, and interactive 3D websites with JavaScript, HTML, CSS, Node.js and AWS. On **[shanebrumback.com](https://www.shanebrumback.com)** I publish free Three.js tutorials with live demos and code you can copy.
 
 ---
+
+## 🛠️ Live 3D Game Editor (Indie Forge Studio)
+
+The **[Live 3D Game Editor](https://editor.indieforgestudio.com/)** lets you remix real Three.js games right in the browser: pick a template, tune it live, edit the code, add free 3D models and publish your own playable game. New this week: a **scene object tree**, an **object properties popup** (transform, size, material, shadows, physics), a **code panel toolbar** (find and replace, undo/redo, format, fold, go to line, font size), **Help** with 26 articles plus an **Interactive Tour**, a tidy **☰ menu** and the **IFS logo** in the top bar. Read more: [Indie Forge Studio Live Code Editor](https://www.shanebrumback.com/articles/indie-forge-studio-live-code-editor.html).
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-code-panel-toolbar.jpg" width="100%" alt="Live 3D Game Editor with the IFS logo, scene object tree and code panel toolbar" /></a><br/><sub>Scene object tree + code panel toolbar</sub></td>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-object-properties-popup.jpg" width="100%" alt="Live 3D Game Editor object properties popup with transform, size, material and physics" /></a><br/><sub>Object properties popup</sub></td>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-help-interactive-tour.jpg" width="100%" alt="Live 3D Game Editor Help knowledge base and Interactive Tour" /></a><br/><sub>Help articles + Interactive Tour</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-menu-and-ifs-logo.jpg" width="100%" alt="Live 3D Game Editor menu with About, FAQ, How to, Games, Articles and Tutorials" /></a><br/><sub>☰ menu: About, FAQ, How to, Tutorials</sub></td>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-scene-object-tree.jpg" width="100%" alt="Live 3D Game Editor scene with shapes, tool rail and Play button" /></a><br/><sub>Edit shapes, then press Play</sub></td>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-sign-in.jpg" width="100%" alt="Live 3D Game Editor sign-in screen: remix, tune, play and publish 3D games" /></a><br/><sub>Free with an Indie Forge Studio account</sub></td>
+</tr>
+</table>
+
+🧱 **[Free 3D Assets](https://indieforgestudio.com/3d-assets/)**: 80+ free GLB models for Three.js games, sorted into [characters](https://indieforgestudio.com/3d-assets/characters/), [animals](https://indieforgestudio.com/3d-assets/animals/), [vehicles](https://indieforgestudio.com/3d-assets/vehicles/), [weapons](https://indieforgestudio.com/3d-assets/weapons/), [trees](https://indieforgestudio.com/3d-assets/trees/) and [rocks](https://indieforgestudio.com/3d-assets/rocks/), each usable in the editor.
 
 ## 🎮 Featured Game: Super Soldier Battle
 
@@ -87,18 +107,18 @@ Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI
 </tr>
 </table>
 
-## 🆕 New Games This Month (Indie Forge Studio)
+## 🆕 New Games (Indie Forge Studio)
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://arenablasters.com/"><img src="https://www.shanebrumback.com/images/arena-blasters-og.jpg?v=20261115ab" width="100%" alt="Arena Blasters, a free online 3D arena shooter built with Three.js" /></a><br/><b>Arena Blasters</b><br/><sub>Free 3D arena shooter (Nov 16)</sub></td>
-<td width="33%" align="center"><a href="https://indieforgestudio.com/games/strike-flick/"><img src="https://www.shanebrumback.com/images/strike-flick-og.jpg?v=20261118" width="100%" alt="Strike Flick, a free Three.js 3D synthwave bowling game" /></a><br/><b>Strike Flick</b><br/><sub>Synthwave 3D bowling (Nov 18)</sub></td>
-<td width="33%" align="center"><a href="https://indieforgestudio.com/games/sky-strike-lanes/"><img src="https://www.shanebrumback.com/images/sky-strike-lanes-og.jpg?v=20261115" width="100%" alt="Sky Strike Lanes, a free Three.js 3D jet lane shooter game" /></a><br/><b>Sky Strike Lanes</b><br/><sub>Jet lane shooter (Nov 15)</sub></td>
+<td width="33%" align="center"><a href="https://indieforgestudio.com/games/rail-grind-rush/"><img src="https://indieforgestudio.com/images/og/rail-grind-rush.jpg?v=20261202" width="100%" alt="Rail Grind Rush, a free Three.js 3D rail grinding game" /></a><br/><b>Rail Grind Rush</b><br/><sub>3D rail grinding (Dec 2)</sub></td>
+<td width="33%" align="center"><a href="https://indieforgestudio.com/games/lava-bridge-dash/"><img src="https://indieforgestudio.com/images/og/lava-bridge-dash.jpg?v=20261125" width="100%" alt="Lava Bridge Dash, a free Three.js 3D lava bridge game" /></a><br/><b>Lava Bridge Dash</b><br/><sub>Lava bridge runner (Nov 25)</sub></td>
+<td width="33%" align="center"><a href="https://indieforgestudio.com/games/rocket-lander/"><img src="https://www.shanebrumback.com/images/rocket-lander-og.jpg" width="100%" alt="Rocket Lander, a free Three.js 3D portrait rocket landing game" /></a><br/><b>Rocket Lander</b><br/><sub>Portrait rocket landing (Nov 27)</sub></td>
 </tr>
 <tr>
+<td align="center"><a href="https://arenablasters.com/"><img src="https://www.shanebrumback.com/images/arena-blasters-og.jpg?v=20261115ab" width="100%" alt="Arena Blasters, a free online 3D arena shooter built with Three.js" /></a><br/><b>Arena Blasters</b><br/><sub>Free 3D arena shooter (Nov 16)</sub></td>
+<td align="center"><a href="https://indieforgestudio.com/games/strike-flick/"><img src="https://www.shanebrumback.com/images/strike-flick-og.jpg?v=20261118" width="100%" alt="Strike Flick, a free Three.js 3D synthwave bowling game" /></a><br/><b>Strike Flick</b><br/><sub>Synthwave 3D bowling (Nov 18)</sub></td>
 <td align="center"><a href="https://indieforgestudio.com/games/anatomy-skeletal-system/"><img src="https://www.shanebrumback.com/images/skeletal-system-3d-anatomy-quiz-article-card-20261116.jpg?v=20261116c1" width="100%" alt="Skeletal System 3D anatomy quiz, one of nine free Three.js medical anatomy games" /></a><br/><b>3D Anatomy Quizzes</b><br/><sub>9 medical anatomy games (Nov 14)</sub></td>
-<td align="center"><a href="https://indieforgestudio.com/games/neon-turret-rush/"><img src="https://www.shanebrumback.com/images/neon-turret-rush-og.jpg?v=20261114cr" width="100%" alt="Neon Turret Rush, a free Three.js 3D turret shooter game" /></a><br/><b>Neon Turret Rush</b><br/><sub>Neon turret shooter (Nov 14)</sub></td>
-<td align="center"><a href="https://indieforgestudio.com/games/drift-dash/"><img src="https://www.shanebrumback.com/images/drift-dash-og.jpg?v=20261114cr" width="100%" alt="Drift Dash, a free Three.js 3D drift racing game" /></a><br/><b>Drift Dash</b><br/><sub>3D drift racing (Nov 11)</sub></td>
 </tr>
 </table>
 
@@ -140,14 +160,14 @@ Hi, I'm **Shane Brumback**. I'm a **Three.js and WebGL game developer** and **AI
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-multiplayer-game-interpolation-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-multiplayer-game-interpolation-tutorial-card.jpg?v=20261118wk" width="100%" alt="Three.js multiplayer game tutorial: smooth remote players with interpolation" /></a><br/><sub>Multiplayer: smooth players with interpolation</sub></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/threejs-multiplayer-game-authoritative-server-websockets.html"><img src="https://www.shanebrumback.com/images/threejs-multiplayer-game-authoritative-server-websockets-card.jpg?v=20261118wk" width="100%" alt="Three.js multiplayer game article: authoritative server with WebSockets" /></a><br/><sub>Multiplayer: authoritative server with WebSockets</sub></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-verlet-hanging-cloth-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-verlet-hanging-cloth-tutorial-card.jpg?v=20261113cs1" width="100%" alt="Three.js cloth simulation part 1: hang a Verlet cloth sheet" /></a><br/><sub>Cloth simulation part 1: Verlet cloth</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-projectile-trajectory-artillery-aim-arc-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-projectile-trajectory-artillery-aim-arc-tutorial-card.jpg?v=20261202wk" width="100%" alt="Three.js projectile trajectory tutorial: build an artillery aim arc" /></a><br/><sub>Projectile trajectory: artillery aim arc</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/threejs-projectile-trajectory-gravity-drag-wind.html"><img src="https://www.shanebrumback.com/images/threejs-projectile-trajectory-gravity-drag-wind-card.jpg?v=20261202wk" width="100%" alt="Three.js projectile trajectory article: gravity, drag and wind" /></a><br/><sub>Why game shots curve: gravity, drag, wind</sub></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/tutorials/how-to-build-rocket-lander-portrait-game-threejs.html"><img src="https://www.shanebrumback.com/images/rocket-lander-og.jpg" width="100%" alt="How to build a 3D rocket lander portrait game in Three.js" /></a><br/><sub>Build a portrait rocket lander game</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-wind-flag-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-wind-flag-tutorial-card.jpg?v=20261113cs2" width="100%" alt="Three.js cloth simulation part 2: wave a flag in the wind" /></a><br/><sub>Cloth simulation part 2: flag in the wind</sub></td>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-tearable-flag-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-cloth-simulation-tearable-flag-tutorial-card.jpg?v=20261113cs3" width="100%" alt="Three.js cloth simulation part 3: build a tearable wind flag" /></a><br/><sub>Cloth simulation part 3: tearable flag</sub></td>
-<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rapier-physics-rocket-lander-tutorial.html"><img src="https://www.shanebrumback.com/images/threejs-rapier-physics-rocket-lander-tutorial-card.jpg?v=20261104" width="100%" alt="Three.js Rapier physics tutorial: rocket lander with thrust and wind" /></a><br/><sub>Rapier physics: rocket lander</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rapier-physics-how-to-create-a-gta-style-car-game.html"><img src="https://www.shanebrumback.com/images/threejs-vehicle-physics-gta-style-car-tutorial-card.jpg?v=20261126p9" width="100%" alt="Three.js and Rapier physics part 1: create a GTA-style car game" /></a><br/><sub>GTA-style car game part 1: driving physics</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-night-lighting-gta-style-car-game.html"><img src="https://www.shanebrumback.com/images/threejs-gta-style-car-part-2-night-lighting-card.jpg?v=20261126p9" width="100%" alt="Three.js and Rapier physics part 2: night lighting for a GTA-style car game" /></a><br/><sub>Part 2: night lighting</sub></td>
+<td align="center"><a href="https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-rain-weather-effects-gta-style-car-game.html"><img src="https://www.shanebrumback.com/images/threejs-gta-style-car-part-3-rain-and-puddles-card.jpg?v=20261126p9" width="100%" alt="Three.js and Rapier physics part 3: rain and weather for a GTA-style car game" /></a><br/><sub>Part 3: rain and puddles</sub></td>
 </tr>
 </table>
 
