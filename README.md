@@ -141,16 +141,15 @@ The **[Live 3D Game Editor](https://editor.indieforgestudio.com/)** lets you rem
 
 ➡️ All games: **[shanebrumback.com/3d-games.html](https://www.shanebrumback.com/3d-games.html)**
 
-## 🔥 Indie Forge Studio & STEM Studio
+## 🔥 Indie Forge Studio
 
 <table>
 <tr>
 <td width="33%" align="center"><a href="https://www.shanebrumback.com/indieforge-index.html"><img src="https://www.shanebrumback.com/images/indie-forge-logo-hero.png" width="100%" alt="Indie Forge Studio logo: Three.js 3D games, tutorials and interactive experiences" /></a><br/><b>Indie Forge Studio</b></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/stem-studio-3d-game-engine.html"><img src="https://www.shanebrumback.com/images/stem-studio-logo.png" width="100%" alt="STEM Studio, an AI-driven 3D game engine powered by Three.js" /></a><br/><b>STEM Studio AI 3D Game Engine</b></td>
-<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/endless-terrain-threejs-stem-studio.html"><img src="https://www.shanebrumback.com/images/endless-terrain-threejs-stem-studio-game-engine.jpg" width="100%" alt="Endless procedural terrain made in Three.js with STEM Studio" /></a><br/><b>Endless Terrain</b></td>
+<td width="33%" align="center"><a href="https://editor.indieforgestudio.com/"><img src="images/live-3d-game-editor/live-3d-game-editor-scene-object-tree.jpg" width="100%" alt="Live 3D Game Editor by Indie Forge Studio, remix Three.js games in the browser" /></a><br/><b>Live 3D Game Editor</b></td>
+<td width="33%" align="center"><a href="https://www.shanebrumback.com/articles/vfx-fire-stem-demo.html"><img src="https://www.shanebrumback.com/images/vfx-fire-stem.png" width="100%" alt="Real-time Three.js VFX fire system demo with three campfire styles" /></a><br/><b>VFX Fire System</b></td>
 </tr>
 <tr>
-<td align="center"><a href="https://www.shanebrumback.com/articles/vfx-fire-stem-demo.html"><img src="https://www.shanebrumback.com/images/vfx-fire-stem.png" width="100%" alt="Real-time Three.js VFX fire system demo with three campfire styles" /></a><br/><b>VFX Fire System</b></td>
 <td align="center"><a href="https://www.shanebrumback.com/articles/vfx-bomb-stem-demo.html"><img src="https://www.shanebrumback.com/images/vfx_bomb_stem_demo.png" width="100%" alt="Three.js VFX bomb demo with explosive particle effects" /></a><br/><b>VFX Bomb Demo</b></td>
 <td align="center"><a href="https://www.shanebrumback.com/articles/webgl-threejs-online-game-advantages.html"><img src="https://www.shanebrumback.com/images/webgl-threejs-online-game-advantages.png" width="100%" alt="Why WebGL and Three.js are the future of online game development" /></a><br/><b>Why WebGL & Three.js for Online Games</b></td>
 </tr>
